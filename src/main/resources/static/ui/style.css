@@ -1,0 +1,116 @@
+*{box-sizing:border-box}
+:root{font:16px/1.5 "Segoe UI",system-ui,sans-serif;color:#1d2039;background:#f6f7fc;--purple:#5546db;--edge:#dddfee}
+body,h1,h2,p{margin:0}
+body{min-height:100vh;background:radial-gradient(ellipse at 50% -15%,#e9e7ff 0%,transparent 62%)}
+.wrap{width:min(716px,91%);margin:auto}
+header{background:#ffffffef;border-bottom:1px solid #e5e5f0}
+header .wrap,.line,.options,article{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header .wrap{height:76px;width:min(1080px,91%)}
+.brand{display:flex;align-items:center;color:inherit;font-weight:750;font-size:24px;letter-spacing:-1.15px;text-decoration:none}
+.brand img{width:37px;margin-right:10px}
+.brand span,h1 span,.text,a{color:var(--purple)}
+.local{color:#555c75;font-size:13px;font-weight:500;display:flex;align-items:center;gap:8px}
+.local:before{content:'';display:inline-block;background:#15946b;border-radius:50%;height:8px;width:8px;box-shadow:0 0 0 4px #e5faf4}
+main{padding:clamp(42px,9vh,100px) 0 48px}
+h1{font-size:clamp(38px,5vw,56px);letter-spacing:-.055em;line-height:1.2}
+h1,.intro,.note{text-align:center}
+.intro{font-size:17px;margin:12px 0 32px;color:#60647d}
+form,article{background:white;border:1px solid #e1e2f0;border-radius:20px;box-shadow:0 12px 34px -12px #20226419}
+form{padding:30px}
+label,.text,button{font-weight:600}
+button,input,select{font:inherit;color:inherit;background:none;border:0;padding:0;min-width:0}
+button,select{cursor:pointer}
+button{font-weight:600}
+.text{font-size:14px}
+.text:hover,a:hover{text-decoration:underline}
+.brand:hover{text-decoration:none}
+svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+.symbols{position:absolute;width:0;height:0}
+.field,.expiry,.primary,.copy{display:flex;align-items:center;gap:10px}
+.field,.expiry,#deadline{border:1px solid #ccd0e0;border-radius:10px;padding:0 14px}
+.field{margin:11px 0 20px;background:#fbfbfe;color:#717793}
+.field:focus-within,.expiry:focus-within{border-color:var(--purple);box-shadow:0 0 0 3px #edebff}
+.field input{flex:1;color:#22253b;height:56px;outline:none}
+.expiry,#deadline{height:46px;font-size:14px;color:#494f69}
+.expiry select{height:100%;outline:none}
+.options{flex-wrap:wrap}
+.primary,.copy{justify-content:center;padding:0 22px;border-radius:10px;background:var(--purple);height:48px;color:white;margin-left:auto}
+.primary:hover{background:#4536bc}
+button:disabled{opacity:.6}
+#error:not(:empty){margin-top:14px;color:#ae254a}
+.note{font-size:13px;color:#666b82;margin-top:24px}
+section{margin-top:32px}
+h2{font-size:20px;letter-spacing:-.04em}
+article{margin-top:12px;padding:20px 24px;border-radius:14px}
+.info{min-width:0}
+.info a{display:block;font-weight:650;overflow-wrap:anywhere;text-decoration:none}
+.info a:hover{text-decoration:underline}
+.info a[aria-disabled]{color:#76778a;text-decoration:line-through}
+.info p{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#626981;font-size:14px;margin:3px 0}
+small{font-size:12px;color:#626981}
+.copy{height:40px;padding:0 14px;background:#eeedff;color:#4839bc;font-size:14px}
+.copy svg,.expiry svg{width:17px}
+.copy:hover{background:#e1dfff}
+[hidden]{display:none!important}
+main{padding-top:clamp(26px,5vh,60px)}
+h1{font-size:clamp(35px,5vw,48px)}
+.intro{margin:9px 0 24px}
+.types,.commands,.tags{display:flex;align-items:center;gap:6px}
+fieldset{padding:0;border:0;margin:0 0 20px;min-width:0}
+legend{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.types{padding:5px;border-radius:12px;background:#f1f2f9}
+.types label{position:relative;flex:1;cursor:pointer}
+.types input{position:absolute;opacity:0}
+.types span{display:grid;place-items:center;min-height:42px;padding:4px;border-radius:8px;font-size:15px;color:#585b74;text-align:center}
+.types input:checked + span{color:#4836c9;background:white;box-shadow:0 1px 5px #1517571c}
+.types input:focus-visible + span{outline:2px solid var(--purple)}
+#hint,details p,#editing p{font-size:14px;color:#616779;margin-top:10px}
+#cap{display:flex;align-items:center;gap:14px;margin-top:14px;font-size:14px}
+#cap input{width:108px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:12px 0 16px}
+.pair label{font-size:14px;min-width:0}
+.pair input,#cap input{border:1px solid #ccd0e0;border-radius:8px;height:43px;padding:0 10px;background:white;font-size:14px;font-weight:400}
+.pair input{display:block;width:100%;margin-top:6px}
+details{margin:0 0 20px;padding-bottom:17px;border-bottom:1px solid #e6e7f3}
+summary{cursor:pointer;font-size:14px;font-weight:600;color:#494f69}
+summary small{margin-left:6px;font-weight:400}
+summary::marker{color:var(--purple)}
+#editing{background:#f5f4ff;padding:16px;border-radius:12px;margin-bottom:18px}
+#editing-link{display:block;color:#4839bc;overflow-wrap:anywhere;font-size:14px}
+#notice:not(:empty){margin:14px 0 0;font-weight:600;font-size:14px;color:#197557}
+#notice:not(:empty) + section{margin-top:12px}
+.commands{flex-shrink:0;gap:10px}
+.edit{color:#494f69;background:white;border:1px solid #d5d9e6;padding:0 16px;border-radius:10px;height:40px;font-size:14px}
+.edit:hover{border-color:var(--purple);color:var(--purple)}
+.tags{flex-wrap:wrap;margin-bottom:6px}
+.tags span{background:#f1f1fb;color:#5046aa;border-radius:6px;padding:2px 8px;font-size:12px;font-weight:600}
+.tags .active{background:#e4f7ed;color:#126443}
+.tags .spent{background:#feebed;color:#a22b44}
+#clear{margin-top:14px}
+.confirm{text-align:center;max-width:550px;margin-top:8vh}
+.confirm h1{margin-top:16px}
+.confirm form{border:0;box-shadow:none;background:none;padding:0}
+.confirm button{margin:auto}
+@media(max-width:600px){
+  .types{gap:2px}
+  .types span{font-size:13px;min-height:48px;line-height:1.2}
+  .pair{grid-template-columns:minmax(0,1fr)}
+  .commands{width:100%}
+  .commands button{flex:1}
+  .intro{font-size:15px}
+  #hint{font-size:13px}
+  #cancel{margin:auto}
+}
+@media(max-width:600px){
+  form,article{padding:18px}
+  .intro{font-size:15px;margin-bottom:24px}
+  .primary,.expiry,#deadline{width:100%}
+  .expiry select{flex:1}
+  .local{font-size:12px}
+  .brand{font-size:21px}
+  .brand img{width:32px}
+  article{flex-wrap:wrap}
+  .info{width:100%}
+  .copy{margin:0}
+  .text{font-size:13px}
+}
